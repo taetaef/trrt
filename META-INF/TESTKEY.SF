@@ -1,0 +1,35 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: OzaaGyPRWY1lesx6ul3omDlme6h12xP1YTlMwuOaIdI=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: KZr3m0ilaiGaYyEhWVitvdXZ5n1/gWn88hOvTP+rXpQ=
+
+Name: assets/web/index.html
+SHA-256-Digest: ZcneFRuFZ75P9l/yt3D8bGeYCpG2+yNomzoJ8TDF6WM=
+
+Name: assets/web/script.js
+SHA-256-Digest: n3QXLFcQ/HPNlvifBsu/Tg3lqPOIhup/We6hpMa2Zy8=
+
+Name: assets/web/styles.css
+SHA-256-Digest: 0X5/YsWT6FZtCC35T/b/eXhr3jk+d8Y5enoh9bVHwRc=
+
+Name: classes.dex
+SHA-256-Digest: GRnGv4ZrxbNSW/5n69ox5XNsgpal0KdC2sgFpHqsSRc=
+
+Name: classes2.dex
+SHA-256-Digest: fyuuP0RUXbXupmdmBOWj15xiP7dSSh3BiryW/AZ/fLw=
+
+Name: res/drawable-xhdpi-v4/app_icon.png
+SHA-256-Digest: ysUljBKI9Lhef5NQNKi0jX3S/RCU31QPiGrXDLQ9fEk=
+
+Name: res/drawable-xhdpi-v4/default_image.png
+SHA-256-Digest: aktsDrhwy3ex8ad59r3aoV+5TJncFYVy98Lcvjc4s44=
+
+Name: res/layout/main.xml
+SHA-256-Digest: kcwYFHaPlU5T7ARKBcT3Koz6zh+ri6KrToM7wQlPKfM=
+
+Name: resources.arsc
+SHA-256-Digest: nEKa/kuyuYwJ3VGl4+hp+RUsTkaj+nr4OqzpRd4zGB4=
+

@@ -1,0 +1,32 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: M44i68/Rof3UKN13ocoY5tb3Kp9UbK8gabYoS5N4i1c=
+
+Name: assets/web/index.html
+SHA-256-Digest: /0mhUZf1wTmUI+pdt069dgJ7VuW8/oo5sYvzZhYy+NI=
+
+Name: assets/web/script.js
+SHA-256-Digest: 5t44Tad2pE3HVP0B3js1gRRyQqSQvLALA8NEXWI+7UA=
+
+Name: assets/web/styles.css
+SHA-256-Digest: fy3LtUuYmboPa2PIZx/LzfAaMd8fX0qGi9D3R9ELSng=
+
+Name: classes.dex
+SHA-256-Digest: cPZaXcLZ7qcx7/5IrLv90vGn7+FRtkfzDkoSRpH83DA=
+
+Name: classes2.dex
+SHA-256-Digest: fCOR8U9uBynrsdnnjD5kG4bhoQFd04auj+8KVWfyepc=
+
+Name: res/drawable-xhdpi-v4/app_icon.png
+SHA-256-Digest: vyRoL6BQr/vDvarhXNVTLBN1iloObVMFz61S3e/E1XE=
+
+Name: res/drawable-xhdpi-v4/default_image.png
+SHA-256-Digest: B0d9ijOaAGx/hf4odj1JhA/R45GJYIgbcpizgNCiiUc=
+
+Name: res/layout/main.xml
+SHA-256-Digest: xsTy1ovLMzLfJ+I6QwDiOmj8Vp077hb3RaWLiIDt31M=
+
+Name: resources.arsc
+SHA-256-Digest: 5cLhKbiAW6aK9+NMH+hJ7WQmFcXP5q0MDSbwsr3Rdhg=
+
